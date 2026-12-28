@@ -1,20 +1,37 @@
 
 
-\<!-- ================= HEADER ================= -->
+<!-- =============== CYBERPUNK HEADER =============== -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090D1A,50:312E81,100:06B6D4&height=220&section=header&text=NIBIR231&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=BUILD.%20BREAK.%20LEARN.%20REPEAT.&descSize=18&descAlignY=55](https://capsule-render.vercel.app/api?type=waving\&color=0:090D1A,50:312E81,100:06B6D4\&height=220\&section=header\&text=NIBIR231\&fontSize=65\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35\&desc=BUILD.%20BREAK.%20LEARN.%20REPEAT.\&descSize=18\&descAlignY=55)" width="100%" />
+  <!-- Animated Cyberpunk Coding Banner -->
+  <img
+    src="./assets/nibir231-cyberpunk.gif"
+    width="100%"
+    alt="NIBIR231 Cyberpunk Coding Animation"
+  />
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Software+Developer+in+Progress;Exploring+AI+%26+Machine+Learning;Competitive+Programming+Enthusiast;Cybersecurity+%26+Open+Source+Explorer](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=67E8F9\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Student;Software+Developer+in+Progress;Exploring+AI+%26+Machine+Learning;Competitive+Programming+Enthusiast;Cybersecurity+%26+Open+Source+Explorer)" alt="Typing SVG" />
-\</a>
+  <br/>
 
-\<p>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=NIBIR231&label=PROFILE+VIEWS&color=0891b2&style=flat-square](https://komarev.com/ghpvc/?username=NIBIR231\&label=PROFILE+VIEWS\&color=0891b2\&style=flat-square)" />
-\</p>
+  <!-- Animated Developer Introduction -->
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Software+Developer+in+Progress;Exploring+AI+%26+Machine+Learning;Competitive+Programming+Enthusiast;Cybersecurity+%26+Open+Source+Explorer"
+      alt="Typing SVG"
+    />
+  </a>
 
-\</div>
+  <br/>
+
+  <!-- Profile Views -->
+  <img
+    src="https://komarev.com/ghpvc/?username=NIBIR231&label=PROFILE+VIEWS&color=0891b2&style=flat-square"
+    alt="Profile Views"
+  />
+
+</div>
+
+<!-- =============== END HEADER =============== -->
 
 ---
 
